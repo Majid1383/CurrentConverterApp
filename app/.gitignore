@@ -1,0 +1,45 @@
+/build
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log/Generated files
+*.log
+*.apk
+*.aab
+*.aar
+*.iml
+*.hprof
+
+# IntelliJ / Android Studio files
+.idea/
+*.iws
+*.ipr
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Keystore (DO NOT upload!)
+*.jks
+*.keystore
+
+# Firebase/Secrets
+google-services.json
+*.env
+*.key
+
+# Jetpack Compose previews cache
+.compose-cache/
+
+# Android Studio captures
+captures/
+
+# Generated files by lint or crashlytics
+lint/intermediates/
+lint/generated/
